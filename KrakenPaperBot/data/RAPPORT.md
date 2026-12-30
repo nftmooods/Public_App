@@ -1,6 +1,6 @@
 # KrakenPaperBot — simulation
 
-Mis à jour le 30/12/2026 11:59
+Mis à jour le 30/12/2026 19:18
 
 ## Profil prudent
 
@@ -21,8 +21,6 @@ Critères pour envisager de l'argent réel :
   [ ] recul maximal du capital inférieur à 20 %
 
 Dernières décisions :
-27/12 21:50  -       HALT               34.85  recul de 31% depuis le sommet (50.58 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
-27/12 21:50  -       EQUITY             34.85  capital simulé 34.85 USD dont 34.85 USD de cash
 28/12 01:24  -       HALT               34.85  recul de 31% depuis le sommet (50.58 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
 28/12 01:24  -       EQUITY             34.85  capital simulé 34.85 USD dont 34.85 USD de cash
 28/12 08:05  -       HALT               34.85  recul de 31% depuis le sommet (50.58 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
@@ -41,6 +39,8 @@ Dernières décisions :
 30/12 04:08  -       EQUITY             34.85  capital simulé 34.85 USD dont 34.85 USD de cash
 30/12 11:59  -       HALT               34.85  recul de 31% depuis le sommet (50.58 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
 30/12 11:59  -       EQUITY             34.85  capital simulé 34.85 USD dont 34.85 USD de cash
+30/12 19:18  -       HALT               34.85  recul de 31% depuis le sommet (50.58 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
+30/12 19:18  -       EQUITY             34.85  capital simulé 34.85 USD dont 34.85 USD de cash
 ```
 
 ## Profil agressif
@@ -62,8 +62,6 @@ Critères pour envisager de l'argent réel :
   [ ] recul maximal du capital inférieur à 20 %
 
 Dernières décisions :
-27/12 21:50  -       HALT               35.55  recul de 31% depuis le sommet (51.42 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
-27/12 21:50  -       EQUITY             35.55  capital simulé 35.55 USD dont 35.55 USD de cash
 28/12 01:24  -       HALT               35.55  recul de 31% depuis le sommet (51.42 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
 28/12 01:24  -       EQUITY             35.55  capital simulé 35.55 USD dont 35.55 USD de cash
 28/12 08:05  -       HALT               35.55  recul de 31% depuis le sommet (51.42 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
@@ -82,20 +80,20 @@ Dernières décisions :
 30/12 04:08  -       EQUITY             35.55  capital simulé 35.55 USD dont 35.55 USD de cash
 30/12 11:59  -       HALT               35.55  recul de 31% depuis le sommet (51.42 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
 30/12 11:59  -       EQUITY             35.55  capital simulé 35.55 USD dont 35.55 USD de cash
+30/12 19:18  -       HALT               35.55  recul de 31% depuis le sommet (51.42 USD) ≥ seuil 30% → aucune nouvelle entrée ce cycle
+30/12 19:18  -       EQUITY             35.55  capital simulé 35.55 USD dont 35.55 USD de cash
 ```
 
 ## Profil accumulation
 
 ```
 Capital : 50.00 → 40.75 USD (-18.5%)
-ETH détenu : 0.000000 (coût moyen 0.00 USD/ETH, cours actuel 1578.12)
+ETH détenu : 0.000000 (coût moyen 0.00 USD/ETH, cours actuel 1552.09)
 Cash disponible : 40.75 USD
 Achats faits : 3   liquidations totales : 3
 Résultat des liquidations passées : -9.25 USD
 
 Dernières décisions :
-27/12 21:50  ETHUSD  SKIP             1606.38  pas de tendance de fond haussière confirmée
-27/12 21:50  -       EQUITY             40.75  capital simulé 40.75 USD dont 0.000000 ETH et 40.75 USD de cash
 28/12 01:24  ETHUSD  SKIP             1577.92  pas de tendance de fond haussière confirmée
 28/12 01:24  -       EQUITY             40.75  capital simulé 40.75 USD dont 0.000000 ETH et 40.75 USD de cash
 28/12 08:05  ETHUSD  SKIP             1548.11  pas de tendance de fond haussière confirmée
@@ -114,6 +112,8 @@ Dernières décisions :
 30/12 04:08  -       EQUITY             40.75  capital simulé 40.75 USD dont 0.000000 ETH et 40.75 USD de cash
 30/12 11:59  ETHUSD  SKIP             1572.35  pas de tendance de fond haussière confirmée
 30/12 11:59  -       EQUITY             40.75  capital simulé 40.75 USD dont 0.000000 ETH et 40.75 USD de cash
+30/12 19:18  ETHUSD  SKIP             1556.70  pas de tendance de fond haussière confirmée
+30/12 19:18  -       EQUITY             40.75  capital simulé 40.75 USD dont 0.000000 ETH et 40.75 USD de cash
 ```
 
 ## Profil memecoin
@@ -135,11 +135,6 @@ Critères pour envisager de l'argent réel :
   [x] recul maximal du capital inférieur à 20 %
 
 Dernières décisions :
-29/12 17:52  DOGE-USDT SKIP                0.05  tendance trop faible ou baissière (EMA20 0.05, EMA50 0.05); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 33 hors zone 45-60; volume 2.4x la moyenne (seuil 1.3x)
-29/12 17:52  SHIB-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 41 hors zone 45-60; volume trop faible (1.3x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
-29/12 17:52  PEPE-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 encore montante (+0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 50 dans la zone 45-60; volume trop faible (1.2x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
-29/12 17:52  WIF-USDT SKIP                0.11  tendance trop faible ou baissière (EMA20 0.11, EMA50 0.11); EMA20 encore montante (+0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 55 dans la zone 45-60; volume 1.5x la moyenne (seuil 1.3x)
-29/12 17:52  -       EQUITY             46.58  capital simulé 46.58 USD dont 46.58 USD de cash
 29/12 23:30  DOGE-USDT SKIP                0.05  tendance trop faible ou baissière (EMA20 0.05, EMA50 0.05); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 41 hors zone 45-60; volume trop faible (0.2x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
 29/12 23:30  SHIB-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 45 hors zone 45-60; volume trop faible (0.7x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
 29/12 23:30  PEPE-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 51 dans la zone 45-60; volume trop faible (0.2x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
@@ -155,4 +150,9 @@ Dernières décisions :
 30/12 11:59  PEPE-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 encore montante (+0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 64 hors zone 45-60; volume trop faible (0.9x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
 30/12 11:59  WIF-USDT SKIP                0.12  tendance nette (EMA20 0.12 > EMA50 0.11 de 0.5%+); EMA20 encore montante (+0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 64 hors zone 45-60; volume trop faible (0.8x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
 30/12 11:59  -       EQUITY             46.58  capital simulé 46.58 USD dont 46.58 USD de cash
+30/12 19:18  DOGE-USDT SKIP                0.05  tendance trop faible ou baissière (EMA20 0.05, EMA50 0.05); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 40 hors zone 45-60; volume 1.3x la moyenne (seuil 1.3x)
+30/12 19:18  SHIB-USDT SKIP                0.00  tendance trop faible ou baissière (EMA20 0.00, EMA50 0.00); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 38 hors zone 45-60; volume 1.5x la moyenne (seuil 1.3x)
+30/12 19:18  PEPE-USDT SKIP                0.00  tendance nette (EMA20 0.00 > EMA50 0.00 de 0.5%+); EMA20 encore montante (+0.00 sur 3 bougies); prix au-dessus de l'EMA rapide; RSI 54 dans la zone 45-60; volume trop faible (1.0x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
+30/12 19:18  WIF-USDT SKIP                0.12  tendance nette (EMA20 0.12 > EMA50 0.12 de 0.5%+); EMA20 qui s'essouffle (-0.00 sur 3 bougies); prix sous l'EMA rapide; RSI 47 dans la zone 45-60; volume trop faible (0.8x la moyenne, seuil 1.3x) : dérive illiquide plutôt qu'un vrai mouvement
+30/12 19:18  -       EQUITY             46.58  capital simulé 46.58 USD dont 46.58 USD de cash
 ```
